@@ -1,1 +1,1 @@
-web: python bot.ru.ру
+web: python bot.ру
